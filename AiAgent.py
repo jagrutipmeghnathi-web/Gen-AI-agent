@@ -2,7 +2,6 @@ from langchain_openai import ChatOpenAI
 from langchain_core.tools import tool
 import requests
 
-api_key = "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"
 
 @tool
 def get_weather(city: str) -> str : 
